@@ -32,7 +32,7 @@ export const experience = [
   {
     company: "Writomat",
     role: "Application Developer · Tech Lead",
-    period: "June 2026 – Present",
+    period: "July 2026 – Present",
     location: "Gurugram",
     description:
       "Tech lead on a 4-person team building a couples relationship app (React Native, Expo, Firebase). Architected Firebase data structures, Figma-to-code pipeline, and core app navigation. One of two technical leads driving iOS development end-to-end.",
@@ -73,7 +73,7 @@ export const projects = [
 export const skillGroups = [
   {
     label: "Frontend & Mobile",
-    skills: ["React", "React Native", "Expo", "Tailwind CSS", "Figma"],
+    skills: ["JavaScript", "React", "React Native", "Expo", "Tailwind CSS", "Figma"],
   },
   {
     label: "Backend",
