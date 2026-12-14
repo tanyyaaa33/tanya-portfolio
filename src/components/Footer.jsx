@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="border-t border-[#c49a6c]/20 px-4 py-10 md:px-6">
       <div className="mx-auto flex max-w-[1100px] flex-col items-center gap-4 sm:flex-row sm:justify-between">
         <p className="text-sm text-[#7a6558]">
-          Designed &amp; Built by {site.name} © 2025
+          Designed &amp; Built by {site.name} © 2026
         </p>
         <div className="flex items-center gap-3">
           <a

@@ -2,6 +2,8 @@ import { MessageCircle } from "lucide-react";
 import { site } from "../data/portfolio";
 
 export default function WhatsAppButton() {
+  if (!site.links.whatsapp) return null;
+
   return (
     <a
       href={site.links.whatsapp}

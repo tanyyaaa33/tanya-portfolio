@@ -63,9 +63,6 @@ export default function Projects() {
           ))}
         </div>
 
-        <p className="mt-10 text-center text-[#7a6558] italic">
-          More projects coming soon...
-        </p>
       </div>
     </AnimatedSection>
   );

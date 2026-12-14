@@ -18,7 +18,13 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Styled only — EmailJS integration can be added in phase 2
+    const subject = encodeURIComponent(
+      `Note from ${formData.name || "your portfolio"}`,
+    );
+    const body = encodeURIComponent(
+      `${formData.message}\n\n${formData.name}\n${formData.email}`,
+    );
+    window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -26,7 +32,7 @@ export default function Contact() {
       <div className="mx-auto max-w-2xl">
         <SectionHeading
           title="Let's Connect"
-          subtitle="Open to internships, freelance, and collaborations. Have a project in mind? I'd love to hear about it."
+          subtitle="Open to SWE internships for May–June 2027."
         />
 
         <AnimatedItem>
@@ -46,6 +52,7 @@ export default function Contact() {
                   value={formData.name}
                   onChange={handleChange}
                   placeholder="Your name"
+                  required
                   className="w-full rounded-xl border border-[#c49a6c]/30 bg-[#faf7f2] px-4 py-3 text-[#3d2b1f] placeholder-[#7a6558]/60 outline-none transition-colors focus:border-[#c49a6c] focus:ring-1 focus:ring-[#c49a6c]/30"
                 />
               </div>
@@ -64,6 +71,7 @@ export default function Contact() {
                   value={formData.email}
                   onChange={handleChange}
                   placeholder="you@email.com"
+                  required
                   className="w-full rounded-xl border border-[#c49a6c]/30 bg-[#faf7f2] px-4 py-3 text-[#3d2b1f] placeholder-[#7a6558]/60 outline-none transition-colors focus:border-[#c49a6c] focus:ring-1 focus:ring-[#c49a6c]/30"
                 />
               </div>
@@ -81,7 +89,8 @@ export default function Contact() {
                   value={formData.message}
                   onChange={handleChange}
                   rows={5}
-                  placeholder="Tell me about your project..."
+                  placeholder="What role or team is this about?"
+                  required
                   className="w-full resize-none rounded-xl border border-[#c49a6c]/30 bg-[#faf7f2] px-4 py-3 text-[#3d2b1f] placeholder-[#7a6558]/60 outline-none transition-colors focus:border-[#c49a6c] focus:ring-1 focus:ring-[#c49a6c]/30"
                 />
               </div>
